@@ -1,0 +1,76 @@
+Hollow Frontline — industrial district combat audio
+
+Tabasco, Gunshot Sounds (field recordings cz, sks, mosin, shotty).
+https://opengameart.org/content/gunshot-sounds
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Kenney, Sci-fi Sounds and Impact Sounds.
+https://kenney.nl/assets/sci-fi-sounds
+https://kenney.nl/assets/impact-sounds
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+
+Little Robot Sound Factory, Sci-Fi Sound Effects Library.
+https://opengameart.org/node/40528
+https://www.littlerobotsoundfactory.com/
+CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+Laser_03 is used in fan, Laser_08 in rail, Laser_02 in ether,
+Menu_Select_01 in ui, and Alarm_Loop_01 in alarm.
+These edits and the game are independent of the source artists.
+
+Amillion's repeating cannon layers short SKS and Mosin recording transients with
+Kenney heavy metal bolt and light plate feed sounds. Its two variants alternate.
+
+Corin's idle motor uses Benboncan, "Circular saw.wav" (portable bench saw).
+https://freesound.org/people/Benboncan/sounds/60179/
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Corin's loaded cut, two tooth bites and run-out use labailey, "electric saw.wav"
+(electric saw cutting metal, Box Shop, San Francisco).
+https://freesound.org/people/labailey/sounds/79690/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Each saw cue is a single section of the author's recording, folded to mono,
+trimmed, levelled and faded. The original pitch is preserved. For the saw
+cues, save the Freesound HQ previews as 60179.mp3 and 79690.mp3 alongside
+the archives below. Start offsets and durations are in field_recordings().
+
+Grace’s pneumatic nail driver uses three individual shots from daveincamas,
+“20061111NailGun.wav”, a recording of a nailer driving nails into wood.
+https://freesound.org/people/daveincamas/sounds/25589/
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+HQ preview saved as 25589.mp3. Three longer mono cuts keep the tool's report
+and pneumatic release. The portable nail tower uses the same recorded tool
+with its own quieter voice group.
+
+Grace's engineering cues below each use one continuous recorded take.
+They are trimmed, downmixed to mono, levelled and given short fades.
+Sources for the new cues, all CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+ThabzMalik, "Metal gate opening and closing" (767058.mp3).
+Steel latch for the slide canister and a separate closing impact for Q.
+https://freesound.org/people/ThabzMalik/sounds/767058/
+
+Sadiquecat, "Stick - Whoosh 9 (Airy)" (802467.mp3).
+The recorded air movement accompanies E's three-canister throw.
+https://freesound.org/people/Sadiquecat/sounds/802467/
+
+Kinoton, "High Voltage Sparks 3x" (499690.mp3).
+Two distinct hall-recorded discharges for E and a longer release for R.
+https://freesound.org/people/Kinoton/sounds/499690/
+
+follytowers, "high-voltage-discharge-1.wav" (415960.mp3).
+Recorded Tesla-coil discharge for slide detonation, core priming and twin emitters.
+https://freesound.org/people/follytowers/sounds/415960/
+
+rubberduck, "25 CC0 bang / firework SFX" (25-CC0-bang-sfx.zip).
+Recorded fireworks, using shot_03 for launch and cannon_02 / cannon_01
+for two mortar impacts with their outdoor tails.
+https://opengameart.org/content/25-cc0-bang-firework-sfx
+
+Place the listed HQ previews and the firework archive in one directory.
+python tools/mix_battle_audio.py <directory> --grace-only reproduces these clips.
+
+Other battle cues: selected individual transients, trimmed, folded to mono, resampled,
+pitch-shifted, layered, echoed, faded and peak-limited for interactive playback.
+To reproduce, obtain the originals above and name the archives tabasco-recordings.zip,
+sci-fi-sounds.zip, impact-sounds.zip and little-robot-scifi.zip. Run
+python tools/mix_battle_audio.py <archive-directory> with numpy and soundfile.
